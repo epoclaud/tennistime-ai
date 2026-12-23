@@ -1,0 +1,21 @@
+# Environnement virtuel
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Données et modèles
+data/
+models/
+*.pkl
+*.joblib
+
+# Variables sensibles
+.env
+
+# Cache des tests
+.pytest_cache/
+
+# Fichiers macOS
+.DS_Store
