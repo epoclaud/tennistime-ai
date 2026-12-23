@@ -19,3 +19,7 @@ models/
 
 # Fichiers macOS
 .DS_Store
+
+echo ".vscode/" >> .gitignore.vscode/
+.vscode/
+.vscode/
